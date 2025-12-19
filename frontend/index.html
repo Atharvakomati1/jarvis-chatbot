@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jarvis</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- API Key Modal -->
+<div id="apiModal" class="modal">
+  <div class="modal-box">
+    <h3>Enter your OpenRouter API Key</h3>
+    <input id="apiKeyInput" placeholder="sk-or-..." />
+    <button onclick="saveApiKey()">Save & Continue</button>
+    <p class="note">
+      Your key is stored locally in your browser and never uploaded.
+    </p>
+  </div>
+</div>
+
+
+<!-- Header -->
+<header class="topbar">
+  <div class="title">🤖Jarvis 0.1</div>
+  <button id="themeToggle">🌙</button>
+</header>
+
+<!-- Chat Area -->
+<main class="chat-wrapper">
+  <div id="messages" class="chat-area"></div>
+</main>
+
+<!-- Input Area -->
+<footer class="input-bar">
+  <input id="text" placeholder="Ask anything..." />
+  <button onclick="send()">Send</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
